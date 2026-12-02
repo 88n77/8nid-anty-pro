@@ -80,10 +80,6 @@ An antidetect browser for people who work with accounts. Every profile gets its 
   </tr>
 </table>
 
-<p align="center">
-  <img src="assets/profiles.webp" alt="Profiles table" width="100%">
-</p>
-
 ## Install
 
 1. Download the installer with the button above or from [the latest release](https://github.com/88n77/8nid-anty-pro/releases/latest).
